@@ -15,16 +15,16 @@
    *With **conda**:*
 
    ```bash
-   conda create -n cdformer python=3.8.8
-   conda activate cdformer
+   conda create -n cdhma python=3.8.8
+   conda activate cdhma
    ```
 
    *With **venv**:*
 
    ```bash
-   python3.8 -m venv cdformer_env
-   source cdformer_env/bin/activate    # Linux/Mac
-   cdformer_env\Scripts\activate       # Windows
+   python3.8 -m venv cdhma_env
+   source cdhma_env/bin/activate    # Linux/Mac
+   cdhma_env\Scripts\activate       # Windows
    ```
 
 2. **Install required packages**:
